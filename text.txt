@@ -1,0 +1,44 @@
+● The visualizations were generated. Let me fix the encoding issue and show you the results.                                                                       
+                                                                                                                                                                   
+  Searched for 1 pattern, read 1 file (ctrl+o to expand)                                                                                                           
+                                                                                                                                                                   
+● VectorSentinel is now fully implemented. Here's the complete system summary:
+                                                                                                                                                                   
+  Files Created                                                                                                                                                    
+                                                                                                                                                                     ┌──────────────────────┬─────────────────────────────────────────────────────────────────────┐                                                                     │         File         │                             Description                             │
+  ├──────────────────────┼─────────────────────────────────────────────────────────────────────┤                                                                   
+  │ vectorsentinel.py    │ Core implementation (PSO optimizer, KS drift detector, SIEM engine) │                                                                   
+  ├──────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ visualize_results.py │ Visualization generator for the 2-group comparison                  │
+  ├──────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ requirements.txt     │ Dependencies                                                        │
+  ├──────────────────────┼─────────────────────────────────────────────────────────────────────┤
+  │ README.md            │ Full documentation                                                  │
+  └──────────────────────┴─────────────────────────────────────────────────────────────────────┘
+
+  Experiment Results (2-Group Comparison)
+
+  ┌─────────────────────┬─────────────────┬──────────────────────────┬─────────────┐
+  │       Metric        │ Group 1: Static │ Group 2: PSO+KS Adaptive │ Improvement │
+  ├─────────────────────┼─────────────────┼──────────────────────────┼─────────────┤
+  │ Precision           │ 88.3%           │ 99.6%                    │ +12.8%      │
+  ├─────────────────────┼─────────────────┼──────────────────────────┼─────────────┤
+  │ Recall              │ 99.1%           │ 96.8%                    │ -2.3%       │
+  ├─────────────────────┼─────────────────┼──────────────────────────┼─────────────┤
+  │ F1-Score            │ 93.4%           │ 98.2%                    │ +5.1%       │
+  ├─────────────────────┼─────────────────┼──────────────────────────┼─────────────┤
+  │ False Positive Rate │ 1.85%           │ 0.05%                    │ -97.4%      │
+  └─────────────────────┴─────────────────┴──────────────────────────┴─────────────┘
+
+  Key Components
+
+  1. PSO Optimizer: 30 particles, 50 iterations, multi-objective fitness (precision, recall, specificity)
+  2. KS Drift Detector: Two-sample test with α=0.05, triggers re-optimization on drift
+  3. Segment Analysis: Tests across 3 drift phases (baseline → lateral movement → privilege escalation)
+
+  Generated Visualizations
+
+  - comparison_metrics.png - Performance bar charts
+  - segment_analysis.png - F1 stability across drift segments
+  - optimization_history.png - Threshold/weight evolution
+  - convergence_plot.png - PSO fitness convergence
